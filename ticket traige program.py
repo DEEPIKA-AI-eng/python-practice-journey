@@ -32,3 +32,26 @@ cost = tokens / 1000 * price_per_1000
 print(cost)
 print(round(cost, 2))
 
+#adding a text that looks like no:
+quantity = "2"
+print(int(quantity)+1)
+print(float("0.15")*2)
+print("total " +str(998))
+
+#model costing
+tokens = 250_000
+price_per_10000 = 2.5
+cost = tokens / 10000 * price_per_10000
+print(cost)
+print(round(cost, 2))
+
+print(7//2)
+print(7%2)
+print((3+1)*2)
+
+#int("4.4")
+#print(int("4.4"))
+float("4.4")
+print(float("4.4"))
+
+#if / else statements
