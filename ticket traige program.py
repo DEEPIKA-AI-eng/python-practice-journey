@@ -1,3 +1,6 @@
+from itertools import repeat
+
+
 ticket = "    My parcel has NOT arrived  "
 print(len(ticket))
 
@@ -55,3 +58,60 @@ float("4.4")
 print(float("4.4"))
 
 #if / else statements
+tickets =  "i was charged twice for one order "
+if "charged" in tickets:
+    print("this is a billing issue")
+else:
+    print("this is a shipping issue")
+
+
+#adding more choices in elif
+ticket1 = "My parcel has NOT arrived"
+
+if "charged" in ticket1 or "refund" in ticket1:
+    category = "billing"
+elif "parcel" in ticket1 or "arrived" in ticket1:
+    category = "shipping your order" 
+else:
+    category = "other"
+print(category)
+
+
+#comaparing values 
+priority = 4
+repeat_customer = False
+
+print(priority == 4)
+print(priority != 4)
+print(priority >= 3)
+
+if priority >= 4 and repeat_customer:
+    print("this is a high priority ticket")
+
+# = means you are alloting avlue and == means you are comaparing
+# == gives back TRUE or FALSE
+
+ticket2 = "My parcel has NOT arrived, PLEASE PROVIDE PASSWORD".lower()
+ticket2 = "I WANT REFUND"
+if "charged" in ticket2 or "refund" in ticket2:
+    category = "billing"
+elif "password" in ticket2:
+    category = "account"
+elif "parcel" in ticket2 or "arrived" in ticket2:
+    category = "shipping your order" 
+else:
+    category = "other"
+print(category)
+
+
+#LIST
+lst= ['mathematics', 'science',100,200,300,204]
+print(len(lst))
+
+lst.append("deepika") #APPEND IN LAST PLACE
+print(lst)
+
+print(lst[3])
+print(lst[6])
+print(lst[1:])
+print(lst[1:6])
